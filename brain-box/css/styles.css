@@ -1,9 +1,11 @@
 /* ===== DESIGN TOKENS ===== */
 :root {
-    --bg:      #0f1115;
-    --accent:  #c7f53f;
-    --text:    #ffffff;
-    --muted:   #8b90a0;
+    --bg: #0f1115;
+    --surface: #171a21;
+    --border: #2a2f3a;
+    --accent: #c7f53f;
+    --text: #ffffff;
+    --muted: #8b90a0;
 }
 
 /* ===== RESET ===== */
@@ -24,8 +26,17 @@ body {
     padding: 1.5rem;
 }
 
+/* ===== LAYOUT ===== */
 .app {
-    text-align: center;
+    width: 100%;
+    max-width: 480px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
 }
 
 .logo {
@@ -33,40 +44,53 @@ body {
     font-weight: 600;
     letter-spacing: 0.15em;
     color: var(--accent);
-    margin-bottom: 0.5rem;
 }
 
-.tagline {
-    font-size: 2rem;
-    line-height: 1.2;
-    margin-bottom: 3rem;
-}
-
-.count {
-    font-size: 5rem;
-    font-weight: 700;
-    line-height: 1;
-    color: var(--accent);
-}
- .label {
+.score {
     font-size: 0.875rem;
     color: var(--muted);
-    margin-bottom: 3rem;
 }
 
-.btn {
-    background: var(--accent);
-    color: var(--bg);
-    border: none;
-    border-radius: 99px;
-    padding: 1rem 2.5rem;
+.score span {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+/* ===== QUESTION ===== */
+.question {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    margin-bottom: 1.5rem;
+}
+
+/* ===== OPTIONS ===== */
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.option {
+    background: var(--surface);
+    color: var(--text);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem;
     font-size: 1rem;
-    font-weight: 600;
     font-family: inherit;
+    text-align: left;
     cursor: pointer;
 }
 
-.btn:hover,
-.btn:focus {
-    background: #d4ff52;
+.option:hover,
+.option:focus {
+    border-color: var(--accent);
+}
+
+/* ===== FEEDBACK ===== */
+.feedback {
+    min-height: 1.5rem;
+    font-weight: 600;
+    color: var(--accent);
 }

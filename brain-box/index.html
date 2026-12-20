@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="UTF-8">
@@ -8,13 +8,21 @@
     </head>
     <body>
         <main class="app">
-            <p class="logo">BRAIN BOX</p>
-            <h1 class="tagline">You sabi? Prove it.</h1>
+            <header class="top">
+                <p class="logo">BRAIN BOX</p>
+                <p class="score">Score: <span id="score">0</span></p>
+            </header>
 
-            <p class="count" id="count">0</p>
-            <p class="label">times clicked</p>
+            <h1 class="question">Which Nigerian film became the country's highest-grossing release of all time?</h1>
 
-            <button class="btn" id="start-btn">Start quiz</button>
+            <div class="options">
+                <button class="option" id="option-a">A. A Tribe Called Judah</button>
+                <button class="option" id="option-b">B. The Wedding Party</button>
+                <button class="option" id="option-c">C. Battle on Buka Street</button>
+                <button class="option" id="option-d">D. King of Boys</button>
+            </div>
+
+            <p class="feedback" id="feedback"></p>
         </main>
 
         <script src="js/app.js"></script>
